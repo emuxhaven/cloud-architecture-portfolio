@@ -1,5 +1,5 @@
-# Linux Cheat Sheet — Week 2, Block 1
-
+# Linux Cheat Sheet — Weeks 2-3
+## Week 2 files, permissions, processes
 1. cd ~/practice-week2 — go to a folder
 2. ls -l — list with permissions, owner, size
 3. pwd — show where I am
@@ -41,6 +41,7 @@
 39. sudo chown msaliba:msaliba warmup2.txt — change owner and group together
 40. grep needs a word AND a file — no file means it waits for keyboard input; Ctrl+C stops it
 41. | sends output into the next command; && runs the next command only if the first one worked
+## Week 3 - services, ssh, packages, logs
 42. systemctl list-units --type=service --state=running — list the services that are running
 43. systemctl status ssh — check one service's status (look for Active: active or inactive)
 44. sudo systemctl start ssh — start a service
@@ -55,18 +56,18 @@
 53. htop — live view of processes, CPU and memory (q to quit; mouse works)
 54. sudo grep sshd /var/log/auth.log | tail -5 — find SSH logins in the login log, last 5
 55. q — quit a pager (less) or htop
-chmod u+x file — add execute permission for the owner (symbolic)
-chmod o-r file — remove read permission for others (symbolic)
-ln file hardlink.txt — create a hard link (same file, second name)
-ln -s file softlink.txt — create a soft/symbolic link (points at the file)
-zip -r archive.zip dir — zip a whole directory
-unzip -l archive.zip — list what's inside a zip without extracting
-lsb_release -a — show distro name and version
-cat /etc/os-release — show distro info from the system file
-free -h — show memory and swap usage (human-readable)
-df -h — show disk space usage (human-readable)
-lscpu — show CPU model, count, and architecture
-sudo apt remove -y packagename — remove an installed package
-sudo systemctl restart ssh — stop and start a service again
-sudo systemctl disable ssh — stop a service starting on boot (enable reverses it)
-journalctl -u ssh -f — follow a service's log live (Ctrl+C to stop)
+56. chmod u+x file — add execute permission for the owner (symbolic)
+57. chmod o-r file — remove read permission for others (symbolic)
+58. ln file hardlink.txt — create a hard link (same file, second name)
+59. ln -s file softlink.txt — create a soft/symbolic link (points at the file)
+60. zip -r archive.zip dir — zip a whole directory
+61. unzip -l archive.zip — list what's inside a zip without extracting
+62. lsb_release -a — show distro name and version
+63. cat /etc/os-release — show distro info from the system file
+64. free -h — show memory and swap usage (human-readable)
+65. df -h — show disk space usage (human-readable)
+66. lscpu — show CPU model, count, and architecture
+67. sudo apt remove -y packagename — remove an installed package
+68. sudo systemctl restart ssh — stop and start a service again
+69. sudo systemctl disable ssh — stop a service starting on boot (enable reverses it)
+70. journalctl -u ssh -f — follow a service's log live (Ctrl+C to stop)
