@@ -55,3 +55,18 @@
 53. htop — live view of processes, CPU and memory (q to quit; mouse works)
 54. sudo grep sshd /var/log/auth.log | tail -5 — find SSH logins in the login log, last 5
 55. q — quit a pager (less) or htop
+chmod u+x file — add execute permission for the owner (symbolic)
+chmod o-r file — remove read permission for others (symbolic)
+ln file hardlink.txt — create a hard link (same file, second name)
+ln -s file softlink.txt — create a soft/symbolic link (points at the file)
+zip -r archive.zip dir — zip a whole directory
+unzip -l archive.zip — list what's inside a zip without extracting
+lsb_release -a — show distro name and version
+cat /etc/os-release — show distro info from the system file
+free -h — show memory and swap usage (human-readable)
+df -h — show disk space usage (human-readable)
+lscpu — show CPU model, count, and architecture
+sudo apt remove -y packagename — remove an installed package
+sudo systemctl restart ssh — stop and start a service again
+sudo systemctl disable ssh — stop a service starting on boot (enable reverses it)
+journalctl -u ssh -f — follow a service's log live (Ctrl+C to stop)
